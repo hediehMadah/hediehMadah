@@ -1,19 +1,17 @@
 <div align="center">
-  <h1 align="center">Hi there, I'm Hedieh Madah 👋</h1>
-  <p align="center">
-    <strong>DevOps Engineer | Platform & Reliability Enthusiast</strong>
-  </p>
-  <p align="center">
-    6+ years of hands-on experience in Linux Administration, Kubernetes Infrastructure, GitOps, High Availability, and Observability.
-  </p>
+  <h1>Hi there, I'm Hedieh Madah 👋</h1>
+  <p><strong>DevOps Engineer | Platform & Reliability Enthusiast</strong></p>
+  <p>6+ years of hands-on experience in Linux Administration, Kubernetes Infrastructure, GitOps, High Availability, and Observability.</p>
 
-  <!-- آیکون‌های سوشال و تماس -->
-  <a href="https://linkedin.com/in/hedieh-madah/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hedimadah@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <p>
+    <a href="https://www.linkedin.com/in/hedieh-madah/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="mailto:hedimadah@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+  </p>
 </div>
 
 <br />
